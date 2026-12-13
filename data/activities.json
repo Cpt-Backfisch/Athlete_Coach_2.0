@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-08T13:57:32+01:00",
+ "updated_at": "2026-12-13T10:27:41+01:00",
  "activities": [
   {"start_local": "2024-01-13T11:30:25", "sport_type": "Run", "distance_m": 11684.0, "moving_time_s": 3528, "elapsed_time_s": 3531, "elevation_gain_m": 36.0},
   {"start_local": "2024-01-15T19:35:37", "sport_type": "Swim", "distance_m": 825.0, "moving_time_s": 1527, "elapsed_time_s": 2554, "elevation_gain_m": 0.0},
@@ -440,6 +440,35 @@
   {"start_local": "2026-11-03T19:34:44", "sport_type": "Ride", "distance_m": 29027.2, "moving_time_s": 3614, "elapsed_time_s": 3614, "elevation_gain_m": 0.0},
   {"start_local": "2026-11-06T19:16:00", "sport_type": "WeightTraining", "distance_m": 0.0, "moving_time_s": 3600, "elapsed_time_s": 3600, "elevation_gain_m": 0.0},
   {"start_local": "2026-11-07T14:59:39", "sport_type": "Ride", "distance_m": 35666.3, "moving_time_s": 4507, "elapsed_time_s": 4507, "elevation_gain_m": 0.0},
-  {"start_local": "2026-11-08T12:57:33", "sport_type": "Run", "distance_m": 8480.8, "moving_time_s": 2833, "elapsed_time_s": 2901, "elevation_gain_m": 28.0}
+  {"start_local": "2026-11-08T12:57:33", "sport_type": "Run", "distance_m": 8480.8, "moving_time_s": 2833, "elapsed_time_s": 2901, "elevation_gain_m": 28.0},
+  {"start_local": "2026-11-10T07:52:31", "sport_type": "Ride", "distance_m": 29651.5, "moving_time_s": 3667, "elapsed_time_s": 3667, "elevation_gain_m": 0.0},
+  {"start_local": "2026-11-11T07:06:51", "sport_type": "Run", "distance_m": 9500.1, "moving_time_s": 3248, "elapsed_time_s": 3283, "elevation_gain_m": 21.0},
+  {"start_local": "2026-11-11T18:32:49", "sport_type": "WeightTraining", "distance_m": 0.0, "moving_time_s": 1800, "elapsed_time_s": 1800, "elevation_gain_m": 0.0},
+  {"start_local": "2026-11-12T18:04:28", "sport_type": "Ride", "distance_m": 24315.0, "moving_time_s": 2994, "elapsed_time_s": 2994, "elevation_gain_m": 0.0},
+  {"start_local": "2026-11-13T07:52:53", "sport_type": "Ride", "distance_m": 20689.3, "moving_time_s": 2653, "elapsed_time_s": 2653, "elevation_gain_m": 0.0},
+  {"start_local": "2026-11-14T13:37:45", "sport_type": "WeightTraining", "distance_m": 0.0, "moving_time_s": 3600, "elapsed_time_s": 3600, "elevation_gain_m": 0.0},
+  {"start_local": "2026-11-15T10:02:54", "sport_type": "Run", "distance_m": 16613.5, "moving_time_s": 5777, "elapsed_time_s": 6233, "elevation_gain_m": 49.0},
+  {"start_local": "2026-11-15T12:46:16", "sport_type": "Swim", "distance_m": 650.0, "moving_time_s": 689, "elapsed_time_s": 1544, "elevation_gain_m": 0.0},
+  {"start_local": "2026-11-16T19:00:33", "sport_type": "Ride", "distance_m": 24367.2, "moving_time_s": 3003, "elapsed_time_s": 3003, "elevation_gain_m": 0.0},
+  {"start_local": "2026-11-18T19:24:00", "sport_type": "WeightTraining", "distance_m": 0.0, "moving_time_s": 3600, "elapsed_time_s": 3600, "elevation_gain_m": 0.0},
+  {"start_local": "2026-11-19T17:20:10", "sport_type": "Run", "distance_m": 10902.6, "moving_time_s": 3525, "elapsed_time_s": 3580, "elevation_gain_m": 51.0},
+  {"start_local": "2026-11-20T18:39:50", "sport_type": "Swim", "distance_m": 2000.0, "moving_time_s": 2395, "elapsed_time_s": 2913, "elevation_gain_m": 0.0},
+  {"start_local": "2026-11-21T10:05:13", "sport_type": "Ride", "distance_m": 56248.1, "moving_time_s": 7205, "elapsed_time_s": 7205, "elevation_gain_m": 0.0},
+  {"start_local": "2026-11-22T09:40:43", "sport_type": "Run", "distance_m": 13741.0, "moving_time_s": 4420, "elapsed_time_s": 4424, "elevation_gain_m": 49.0},
+  {"start_local": "2026-11-23T17:47:33", "sport_type": "Ride", "distance_m": 30266.0, "moving_time_s": 3721, "elapsed_time_s": 3721, "elevation_gain_m": 0.0},
+  {"start_local": "2026-11-24T18:13:17", "sport_type": "WeightTraining", "distance_m": 0.0, "moving_time_s": 3600, "elapsed_time_s": 3600, "elevation_gain_m": 0.0},
+  {"start_local": "2026-11-25T17:34:24", "sport_type": "Run", "distance_m": 9669.1, "moving_time_s": 3150, "elapsed_time_s": 3176, "elevation_gain_m": 39.0},
+  {"start_local": "2026-11-26T18:55:35", "sport_type": "Ride", "distance_m": 33352.4, "moving_time_s": 4256, "elapsed_time_s": 4256, "elevation_gain_m": 0.0},
+  {"start_local": "2026-11-29T07:56:44", "sport_type": "Run", "distance_m": 11003.0, "moving_time_s": 3822, "elapsed_time_s": 3829, "elevation_gain_m": 60.0},
+  {"start_local": "2026-12-01T17:52:47", "sport_type": "Ride", "distance_m": 37113.6, "moving_time_s": 4505, "elapsed_time_s": 4505, "elevation_gain_m": 0.0},
+  {"start_local": "2026-12-03T16:49:39", "sport_type": "Ride", "distance_m": 64182.8, "moving_time_s": 8153, "elapsed_time_s": 8153, "elevation_gain_m": 0.0},
+  {"start_local": "2026-12-04T17:08:12", "sport_type": "Run", "distance_m": 10299.0, "moving_time_s": 3205, "elapsed_time_s": 3288, "elevation_gain_m": 35.0},
+  {"start_local": "2026-12-05T12:38:00", "sport_type": "WeightTraining", "distance_m": 0.0, "moving_time_s": 3600, "elapsed_time_s": 3600, "elevation_gain_m": 0.0},
+  {"start_local": "2026-12-06T11:51:20", "sport_type": "Ride", "distance_m": 28757.3, "moving_time_s": 3664, "elapsed_time_s": 3664, "elevation_gain_m": 0.0},
+  {"start_local": "2026-12-09T16:25:38", "sport_type": "Ride", "distance_m": 29386.6, "moving_time_s": 3602, "elapsed_time_s": 3602, "elevation_gain_m": 0.0},
+  {"start_local": "2026-12-10T07:55:27", "sport_type": "Swim", "distance_m": 2100.0, "moving_time_s": 2435, "elapsed_time_s": 2753, "elevation_gain_m": 0.0},
+  {"start_local": "2026-12-10T19:58:00", "sport_type": "WeightTraining", "distance_m": 0.0, "moving_time_s": 3600, "elapsed_time_s": 3600, "elevation_gain_m": 0.0},
+  {"start_local": "2026-12-11T16:53:04", "sport_type": "Ride", "distance_m": 30831.3, "moving_time_s": 3947, "elapsed_time_s": 3947, "elevation_gain_m": 0.0},
+  {"start_local": "2026-12-12T11:24:35", "sport_type": "Run", "distance_m": 18925.6, "moving_time_s": 6048, "elapsed_time_s": 6354, "elevation_gain_m": 71.0}
  ]
 }
